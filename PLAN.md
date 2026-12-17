@@ -3,7 +3,7 @@
 > [!NOTE]
 > **문서 상태: 작성 대기 (선행 문서 완료 후 작성)**
 >
-> 본 문서는 제약 조건, 요구사항, 아키텍처 설계 및 실구현 스펙 문서가 모두 완성된 뒤 작성합니다.
+> 본 문서는 제약 조건, 요구사항, 조작 매핑, 아키텍처 설계 및 실구현 스펙 문서가 모두 완성된 뒤 작성합니다.
 
 ---
 
@@ -11,6 +11,7 @@
 
 - [ ] [CONSTRAINTS.md](file:///c:/Users/uhug/Projects/frontier-poker/CONSTRAINTS.md) 확정
 - [ ] [REQUIREMENTS.md](file:///c:/Users/uhug/Projects/frontier-poker/REQUIREMENTS.md) 확정
+- [ ] [CONTROLS.md](file:///c:/Users/uhug/Projects/frontier-poker/CONTROLS.md) 확정
 - [ ] 아키텍처 설계 문서 (작성 예정)
 - [ ] 실구현 스펙 문서 (작성 예정)
 
